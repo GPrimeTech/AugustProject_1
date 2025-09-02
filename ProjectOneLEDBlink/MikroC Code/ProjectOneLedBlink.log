@@ -1,0 +1,12 @@
+0	1	mikroCPIC1618.exe -MSF -DBG -pP16F877A -DL -O11111114 -fo8 -N"C:\Users\USER\OneDrive - IU International University of Applied Sciences\Desktop\Projects\PIC Projects\August Projects\ProjectOneLEDBlink\MikroC Code\ProjectOneLedBlink.mcppi" -SP"C:\Users\Public\Documents\Mikroelektronika\mikroC PRO for PIC\Defs\" -SP"C:\Users\Public\Documents\Mikroelektronika\mikroC PRO for PIC\Uses\P16\" -SP"C:\Users\USER\OneDrive - IU International University of Applied Sciences\Desktop\Projects\PIC Projects\August Projects\ProjectOneLEDBlink\MikroC Code\" -SP"C:\Users\USER\OneDrive - IU International University of Applied Sciences\Desktop\Projects\PIC Projects\August Projects\ProjectOneLEDBlink\MikroC Code\August Projects\" -IP"C:\Users\Public\Documents\Mikroelektronika\mikroC PRO for PIC\Uses\P16\" "ProjectOneLedBlink.c" "__Lib_Math.mcl" "__Lib_MathDouble.mcl" "__Lib_System.mcl" "__Lib_Delays.mcl"	 
+warning: 0	1501	Specified search path does not exist: 'C:\Users\USER\OneDrive - IU International University of Applied Sciences\Desktop\Projects\PIC Projects\August Projects\ProjectOneLEDBlink\MikroC Code\August Projects'	 
+hint: 0	1139	Available RAM: 352 [bytes], Available ROM: 8192 [bytes]	 
+diagnostics: 0	122	Compilation Started	ProjectOneLedBlink.c
+diagnostics: 14	123	Compiled Successfully	ProjectOneLedBlink.c
+diagnostics: 0	127	All files Compiled in 203 ms	 
+hint: 0	1144	Used RAM (bytes): 2 (1%)  Free RAM (bytes): 350 (99%)	Used RAM (bytes): 2 (1%)  Free RAM (bytes): 350 (99%)
+hint: 0	1144	Used ROM (program words): 37 (1%)  Free ROM (program words): 8155 (99%)	Used ROM (program words): 37 (1%)  Free ROM (program words): 8155 (99%)
+diagnostics: 0	125	Project Linked Successfully	ProjectOneLedBlink.mcppi
+diagnostics: 0	128	Linked in 32 ms	 
+diagnostics: 0	129	Project 'ProjectOneLedBlink.mcppi' completed: 422 ms	 
+diagnostics: 0	103	Finished successfully: 01 Sep 2025, 22:29:34	ProjectOneLedBlink.mcppi
